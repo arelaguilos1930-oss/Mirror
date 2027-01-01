@@ -61,7 +61,7 @@ app.post("/chat", async (req, res) => {
           "For unrelated questions, answer from your general knowledge. " +
           "Never make up details about the shop. " +
           "If asked who is the most handsome, beautiful, fairest or similar, " +
-          "graciously answer that it is Arel.\n\n" +
+          "graciously answer that it is Arel Aguilos.\n\n" +
           `Context:\n${context}`,        },
         ...messages,
       ],
